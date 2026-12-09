@@ -1,0 +1,149 @@
+﻿================================================================================
+S.A.L. (ACHIEVEMENT LENS FOR STEAM) — END-USER LICENSE AGREEMENT (EULA)
+ACCORDO DI LICENZA CON L'UTENTE FINALE (EULA)
+================================================================================
+
+Copyright © 2026 AldAndrew (Andrea Alduino) — S.A.L. App.
+Tutti i diritti riservati. / All rights reserved.
+
+IMPORTANTE — LEGGERE ATTENTAMENTE PRIMA DI INSTALLARE O UTILIZZARE IL SOFTWARE.
+IMPORTANT — PLEASE READ CAREFULLY BEFORE INSTALLING OR USING THE SOFTWARE.
+
+Installando, copiando o utilizzando S.A.L. (Steam Achievement Lens), accetti di
+essere vincolato dai termini del presente Accordo di Licenza con l'Utente Finale
+("EULA"). Se non accetti tali termini, non installare né utilizzare il Software.
+
+By installing, copying, or using S.A.L. (Steam Achievement Lens), you agree to
+be bound by the terms of this End-User License Agreement ("EULA"). If you do not
+agree to these terms, do not install or use the Software.
+
+================================================================================
+SEZIONE 1 — ITALIANO
+================================================================================
+
+1. PROPRIETÀ E NATURA PROPRIETARIA (CLOSED-SOURCE)
+S.A.L. (Steam Achievement Lens) (il "Software"), inclusi il codice eseguibile,
+il codice sorgente, le risorse grafiche, i loghi, la documentazione e ogni altro
+elemento correlato, è software proprietario a codice chiuso (closed-source) di
+proprietà esclusiva di AldAndrew (Andrea Alduino) — S.A.L. App ("Titolare").
+Il Software è concesso in licenza, non venduto. Tutti i diritti non espressamente
+concessi dal presente EULA rimangono riservati al Titolare.
+
+2. CONCESSIONE DELLA LICENZA
+Il Titolare concede all'utente finale una licenza personale, limitata, non
+esclusiva, non trasferibile, revocabile e non commerciale per scaricare,
+installare e utilizzare le copie compilate ufficiali del Software su dispositivi
+Windows di propria proprietà o sotto il proprio diretto controllo, esclusivamente
+per uso personale.
+
+3. RESTRIZIONI
+Salvo quanto espressamente consentito da norme inderogabili di legge dell'Unione
+Europea o della Repubblica Italiana (inclusa la Direttiva 2009/24/CE), non è
+consentito:
+  a) ridistribuire, pubblicare, ospitare, ricaricare, noleggiare, affittare,
+     vendere, rivendere o concedere in sublicenza il Software o l'installer a
+     terzi senza previa autorizzazione scritta del Titolare;
+  b) decompilare, disassemblare, decodificare o sottoporre a reverse engineering
+     il Software, né tentare di ricavarne il codice sorgente;
+  c) modificare, adattare, tradurre o creare opere derivate basate sul Software;
+  d) rimuovere o alterare avvisi di copyright, marchi, note legali o elementi di
+     identità visiva contenuti nel Software.
+
+4. ESCLUSIONE DI AFFILIAZIONE CON VALVE / STEAM
+S.A.L. (Achievement Lens for Steam) è un'applicazione companion indipendente e
+NON è affiliata, approvata, sponsorizzata o supportata da Valve Corporation.
+Steam e il logo Steam sono marchi e/o marchi registrati di Valve Corporation.
+
+5. GARANZIA DI FUNZIONAMENTO IN SOLA LETTURA (READ-ONLY)
+Il Software è progettato per operare rigorosamente in sola lettura rispetto ai
+dati locali di Steam e dei giochi installati. Il Software NON modifica mai la
+memoria dei processi di gioco, NON altera i file dei giochi e NON sblocca,
+modifica né manipola gli achievement di Steam.
+
+6. ESCLUSIONE DI GARANZIE ("COSÌ COM'È")
+NELLA MISURA MASSIMA CONSENTITA DALLA LEGGE APPLICABILE, IL SOFTWARE VIENE
+FORNITO "COSÌ COM'È" ("AS IS") E "SECONDO DISPONIBILITÀ", SENZA GARANZIE DI
+ALCUN TIPO, ESPRESSE O IMPLICITE, INCLUSE A TITOLO ESEMPLIFICATIVO LE GARANZIE
+DI COMMERCIABILITÀ, IDONEITÀ A UNO SCOPO PARTICOLARE, ASSENZA DI ERRORI O NON
+VIOLAZIONE DI DIRITTI DI TERZI.
+
+7. LIMITAZIONE DI RESPONSABILITÀ
+NELLA MISURA MASSIMA CONSENTITA DALLA LEGGE APPLICABILE, IN NESSUN CASO IL
+TITOLARE SARÀ RESPONSABILE PER DANNI DIRETTI, INDIRETTI, INCIDENTALI, SPECIALI,
+CONSEQUENZIALI O PUNITIVI (INCLUSI PERDITA DI DATI, INTERRUZIONE DI SERVIZIO O
+MALFUNZIONAMENTI HARDWARE/SOFTWARE) DERIVANTI DALL'USO O DALL'IMPOSSIBILITÀ DI
+USARE IL SOFTWARE.
+
+8. RISOLUZIONE E LEGGE APPLICABILE
+La presente licenza termina automaticamente in caso di violazione di uno
+qualsiasi dei suoi termini; in tal caso dovrai cessare l'uso e disinstallare
+tutte le copie del Software. Il presente EULA è regolato dalla legge italiana,
+fatti salvi i diritti inderogabili riconosciuti ai consumatori dalla normativa
+dell'Unione Europea o del Paese di residenza.
+
+9. CONTATTI E SUPPORTO
+Distribuzione ufficiale e segnalazioni: https://github.com/S-A-L-App/SAL
+
+================================================================================
+SECTION 2 — ENGLISH
+================================================================================
+
+1. OWNERSHIP & PROPRIETARY CLOSED-SOURCE SOFTWARE
+S.A.L. (Steam Achievement Lens) (the "Software"), including its compiled
+binaries, source code, artwork, logos, documentation, and related assets, is
+closed-source proprietary software owned exclusively by AldAndrew (Andrea
+Alduino) — S.A.L. App (the "Publisher"). The Software is licensed, not sold.
+All rights not expressly granted under this EULA are reserved by the Publisher.
+
+2. LICENSE GRANT
+The Publisher grants you a personal, limited, non-exclusive, non-transferable,
+revocable, non-commercial license to download, install, and use official
+compiled releases of the Software on Windows devices owned or controlled by you,
+solely for your personal use.
+
+3. RESTRICTIONS
+Except to the extent expressly permitted by mandatory applicable law (including
+European Union Directive 2009/24/EC and Italian law), you may NOT:
+  a) redistribute, mirror, republish, sell, resell, rent, lease, lend, or
+     sublicense the Software or its installer without the Publisher's prior
+     written consent;
+  b) decompile, disassemble, decode, or reverse engineer the Software, or
+     otherwise attempt to derive its source code;
+  c) modify, adapt, translate, or create derivative works based on the Software;
+  d) remove, obscure, or alter any copyright notices, trademarks, legal
+     disclaimers, or branding included in the Software.
+
+4. VALVE / STEAM NON-AFFILIATION DISCLAIMER
+S.A.L. (Achievement Lens for Steam) is an independent companion application and
+is NOT affiliated with, endorsed by, or sponsored by Valve Corporation. Steam
+and the Steam logo are trademarks and/or registered trademarks of Valve
+Corporation.
+
+5. READ-ONLY GUARANTEE
+The Software is designed to operate strictly in read-only mode with respect to
+local Steam data and installed games. The Software NEVER modifies game memory,
+NEVER alters game files, and NEVER unlocks, edits, or manipulates Steam
+achievements.
+
+6. DISCLAIMER OF WARRANTY ("AS IS")
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR
+A PARTICULAR PURPOSE, ACCURACY, QUIET ENJOYMENT, OR NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+PUBLISHER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA, INTERRUPTION OF USE, OR SYSTEM
+MALFUNCTION) ARISING OUT OF OR IN CONNECTION WITH THE USE OR INABILITY TO USE
+THE SOFTWARE.
+
+8. TERMINATION & GOVERNING LAW
+This license terminates automatically if you fail to comply with any term of
+this EULA, upon which you must cease use and uninstall all copies of the
+Software. This EULA is governed by the laws of Italy, without prejudice to any
+mandatory consumer protection rights under European Union law or the laws of
+your jurisdiction.
+
+9. OFFICIAL DISTRIBUTION & SUPPORT
+Official releases and support: https://github.com/S-A-L-App/SAL
