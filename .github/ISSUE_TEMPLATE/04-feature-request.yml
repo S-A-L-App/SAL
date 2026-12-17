@@ -1,0 +1,21 @@
+name: "Proposta Funzionalità / Feature Request"
+description: "Suggerisci una nuova funzione o un miglioramento per S.A.L."
+title: "[IDEA] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Cosa vorresti aggiungere o migliorare
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Perché sarebbe utile
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Dettagli o esempi (opzionale)
