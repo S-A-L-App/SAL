@@ -1,0 +1,39 @@
+name: "Guida Imprecisa / Achievement o DLC Mancante"
+description: "Segnala una guida sbagliata, un DLC non riconosciuto o un'icona/dato mancante"
+title: "[GUIDE] "
+labels: ["guides"]
+body:
+  - type: input
+    id: game_name
+    attributes:
+      label: Nome gioco
+    validations:
+      required: true
+  - type: input
+    id: app_id
+    attributes:
+      label: Steam AppID
+      placeholder: "es. 227300"
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Achievement o DLC coinvolto
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Tipo di problema
+      options:
+        - Guida imprecisa o incompleta
+        - DLC non rilevato
+        - Icona o dato mancante
+        - Traduzione errata
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Dettagli
+    validations:
+      required: true
