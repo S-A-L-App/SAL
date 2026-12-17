@@ -1,0 +1,55 @@
+name: "Segnalazione Bug / Bug Report"
+description: "Segnala un errore, crash o comportamento anomalo su Windows o Microsoft Store"
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Canale di installazione
+      options:
+        - Microsoft Store (MSIX)
+        - Installer GitHub (Windows)
+        - Linux / Wine / Proton
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versione di S.A.L.
+      placeholder: "es. v26.1.0-alpha.9"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Sistema operativo
+      placeholder: "es. Windows 11 24H2"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Gioco Steam e AppID (opzionale)
+      placeholder: "es. Euro Truck Simulator 2 (227300)"
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrizione del problema
+      placeholder: "Cosa succede e cosa ti aspettavi."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passi per riprodurlo
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log (%LocalAppData%\SAL\logs\sal.log) o Screenshot
+      render: text
