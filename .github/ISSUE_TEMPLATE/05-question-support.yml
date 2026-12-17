@@ -1,0 +1,21 @@
+name: "Domanda / Supporto / Question"
+description: "Chiedi aiuto su configurazione, account Steam, overlay o comportamento dell'app"
+title: "[HELP] "
+labels: ["question"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versione di S.A.L.
+      placeholder: "es. v26.1.0-alpha.9"
+  - type: input
+    id: os
+    attributes:
+      label: Sistema operativo
+      placeholder: "es. Windows 11 / Fedora"
+  - type: textarea
+    id: question
+    attributes:
+      label: La tua domanda
+    validations:
+      required: true
