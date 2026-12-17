@@ -1,0 +1,48 @@
+name: "Linux / Wine / Proton / Wayland Issue"
+description: "Segnala un problema specifico su Linux (Fedora, Ubuntu, Arch, Steam Deck) via Wine o Proton"
+title: "[LINUX] "
+labels: ["bug", "linux/wine"]
+body:
+  - type: input
+    id: distro_de
+    attributes:
+      label: Distro e Desktop Environment (Wayland / X11)
+      placeholder: "es. Fedora 45, GNOME 51 (Wayland)"
+    validations:
+      required: true
+  - type: input
+    id: wine_proton
+    attributes:
+      label: Versione Wine / Proton
+      placeholder: "es. wine-11.23 (Staging)"
+    validations:
+      required: true
+  - type: dropdown
+    id: steam_type
+    attributes:
+      label: Installazione Steam
+      options:
+        - Flatpak
+        - Nativo (pacchetto distro)
+        - Snap
+        - Altro
+    validations:
+      required: true
+  - type: input
+    id: sal_version
+    attributes:
+      label: Versione di S.A.L.
+      placeholder: "es. v26.1.0-alpha.9"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Descrizione e passi per riprodurlo
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log (AppData/Local/SAL/logs/sal.log) o output diagnostico
+      render: text
